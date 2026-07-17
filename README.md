@@ -1,7 +1,7 @@
 ## 🌱 Bio
 
-I'm a freelance C++ developer with 8 years of experience.
-I'm interested in graphics, simulations, performances and ALife.
+I'm a C++ developer with 5 years of experience.
+I'm interested in graphics, simulations, and optimization.
 
 
 ## 📚 I'm Currently Learning
@@ -13,5 +13,3 @@ I'm interested in graphics, simulations, performances and ALife.
 ## 🔗 Links
 
 [Portfolio](tim-leaf.github.io)
-
-[Malt](https://www.malt.com/profile/timleflem)
