@@ -12,4 +12,4 @@ I'm interested in graphics, simulations, and optimization.
 
 ## 🔗 Links
 
-[Portfolio](tim-leaf.github.io)
+[Portfolio](https://tim-leaf.github.io/)
